@@ -19,3 +19,13 @@ Cleaned messy HR data in MySQL so headcount and attrition reports can be trusted
 
 
 
+## Part 2: HR Dashboards
+
+Built 3 PivotTable Dashboards from the cleaned data:
+- Employees by Type
+- Exited Employees by Type
+- Employees by Performance Score
+
+Key Finding: 79% Fully Meet expectations, only 12% Exceed. Full-Time employees exit the most.
+File: HR_Dashboard_Project.xlsx
+
