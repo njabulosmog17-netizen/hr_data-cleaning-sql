@@ -1,7 +1,7 @@
 ## HR Dashboard
 
-![HR Dashboard]
-(HR_Dashboard_Screenshot.png)
+![HR Dashboard](HR_Dashboard_Screenshot.png)
+
 
 
 
