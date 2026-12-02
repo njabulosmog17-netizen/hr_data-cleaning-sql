@@ -1,3 +1,14 @@
+## HR Dashboard
+
+[HR Dashboard]
+(HR_Dashboard_Screenshot.png)
+
+
+
+
+
+
+
 ## hr_data-cleaning-in-excel
 Cleaned messy HR data in MySQL so headcount and attrition reports can be trusted
 
